@@ -34,7 +34,7 @@ Genera actualizaciones por todas las pautas y puede llegar a ser algo incomodo p
 Decarga de BD para consulta de medicamentos, puede ocupar espacio en el dispositivo.
 Debe revisarse los bloqueos con huella dactilar y pin.
 Bloqueo de toma de captura de pantallas-> Pruebas seguridad.
-Se esta presenta fallo en la parte superior en el botón de actualización del horario, se demora de 6 a 8 seg en cargar los horarios del día y posteriores.
+Se esta presentando fallo en la parte superior en el botón de actualización del horario, se demora de 6 a 8 seg en cargar los horarios del día y posteriores.
 Para que me muestra el horario de toma de medicamentos del día de ayer??
 Pruebas en las versiones 4+ hasta la versión de Android actual y ver su comportamiento.
 muestra comportamiento anómalo la actualización de la base de Datos de medicamentos.
