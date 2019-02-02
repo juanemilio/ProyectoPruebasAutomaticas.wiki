@@ -17,6 +17,7 @@ consulta Base de datos descargada al dispositivo del listado de medicamentos dis
 las pautas pueden asociarse a periodos de tiempo fuera de las 3 comidas diarias, son momentos en los cuales se debe tomar el medicamento.
 al crear las pautas debe indicarse el periodo de repetición por ejemplo se debe tomar 21 días y se descansa de tomar por 7 días, por ejemplo para los anticonceptivos.
 el recetario de medicamentos es para 1 o varios usuarios sobre los cuales se puede configurar en la app
+Pueden ordenarse los medicamentos adicionados al botiquín (Donde se almacenan las medicinas a tomar por el usuario o paciente)
 
 **¿Cual es la finalidad?:**
 Recordar al usuario de la aplicación a que hora debe tomar su medicamento, en que comida debe hacerlo y por cuantos días para que no se le olvide, sobre todo para medicinas que requieren esa clase de seguimiento
@@ -36,4 +37,3 @@ Debe revisarse los bloqueos con huella dactilar y pin.
 Bloqueo de toma de captura de pantallas-> Pruebas seguridad
 Se esta presenta fallo en la parte superior en el botón de actualización del horario, se demora de 6 a 8 seg en cargar los horarios del día y posteriores.
 Para que me muestra el horario de toma de medicamentos del día de ayer??
-
