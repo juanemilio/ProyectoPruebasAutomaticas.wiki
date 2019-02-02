@@ -23,13 +23,12 @@ Pueden ordenarse los medicamentos adicionados al botiquín (Donde se almacenan l
 Recordar al usuario de la aplicación a que hora debe tomar su medicamento, en que comida debe hacerlo y por cuantos días para que no se le olvide, sobre todo para medicinas que requieren esa clase de seguimiento
 
 **Fortalezas:**
-
-
-
-
+Le ayuda a recordar al paciente la Toma de medicamentos sobre todo aquellos que requieren horas y momentos exactos en su dosis, le sirve a personas del área de la salud como a enfermeros a no olvidar la medicación de sus pacientes
 
 **Debilidades:**
-
+Actualización de Base de Datos es lenta y solo aprobados por entidades de sanidad españolas.
+se puede combinar con otras actividades para que tenga como un análisis completo de la salud del paciente
+genera actualizaciones por todas las pautas y puede llegar a ser algo incomodo para el usuario de la app
 
 **Elementos futuros dentro de las pruebas:**
 Decarga de BD para consulta de medicamentos, puede ocupar espacio en el dispositivo
