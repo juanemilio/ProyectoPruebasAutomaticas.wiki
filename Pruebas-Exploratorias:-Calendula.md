@@ -13,7 +13,7 @@ Version actual: 2.5.11 a Nov 2018 según Google Play
 Crea alarmas en el celular para cada una de las comidas cuando se crean y se modifican
 en el botiquín se crean los medicamentos a tomar
 las pautas permiten saber elementos fuera de la rutina, del horario de comidas o en tiempos de descanso esto con el fin de determinar la toma de medicina o suplementos
-consulta Base de datos descargada al dispositivo del listado de medicamentos disponible y permite al usuario descargar su propia base de datos de medicinas.
+consulta Base de datos descargada al dispositivo del listado de medicamentos disponible.
 las pautas pueden asociarse a periodos de tiempo fuera de las 3 comidas diarias, son momentos en los cuales se debe tomar el medicamento.
 al crear las pautas debe indicarse el periodo de repetición por ejemplo se debe tomar 21 días y se descansa de tomar por 7 días, por ejemplo para los anticonceptivos.
 el recetario de medicamentos es para 1 o varios usuarios sobre los cuales se puede configurar en la app
@@ -36,3 +36,5 @@ Debe revisarse los bloqueos con huella dactilar y pin.
 Bloqueo de toma de captura de pantallas-> Pruebas seguridad
 Se esta presenta fallo en la parte superior en el botón de actualización del horario, se demora de 6 a 8 seg en cargar los horarios del día y posteriores.
 Para que me muestra el horario de toma de medicamentos del día de ayer??
+Pruebas en las versiones 4+ hasta la versión de Android actual y ver su comportamiento.
+muestra comportamiento anómalo la actualización de la base de Datos de medicamentos
