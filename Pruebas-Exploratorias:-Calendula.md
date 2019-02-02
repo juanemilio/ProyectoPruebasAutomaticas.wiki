@@ -1,5 +1,5 @@
 **Información del sistema:**  
-Aplicación encargada de recordar al usuario cuando y cuantas pastillas o formulación con medica necesita para que no se le olvide. También trae plan de rutinas para ver este usuario su hábitos alimentarios
+Aplicación encargada de recordar al usuario cuando y cuantas pastillas o formulación con medica necesita para que no se le olvide. También trae plan de rutinas para ver este usuario su hábitos alimentarios.
 
 **Requisitos del sistema mínimos:**
 S.O: Android 4.1.3
@@ -23,18 +23,18 @@ Pueden ordenarse los medicamentos adicionados al botiquín (Donde se almacenan l
 Recordar al usuario de la aplicación a que hora debe tomar su medicamento, en que comida debe hacerlo y por cuantos días para que no se le olvide, sobre todo para medicinas que requieren esa clase de seguimiento
 
 **Fortalezas:**
-Le ayuda a recordar al paciente la Toma de medicamentos sobre todo aquellos que requieren horas y momentos exactos en su dosis, le sirve a personas del área de la salud como a enfermeros a no olvidar la medicación de sus pacientes
+Le ayuda a recordar al paciente la Toma de medicamentos sobre todo aquellos que requieren horas y momentos exactos en su dosis, le sirve a personas del área de la salud como a enfermeros a no olvidar la medicación de sus pacientes.
 
 **Debilidades:**
 Actualización de Base de Datos es lenta y solo aprobados por entidades de sanidad españolas.
-se puede combinar con otras actividades para que tenga como un análisis completo de la salud del paciente
-genera actualizaciones por todas las pautas y puede llegar a ser algo incomodo para el usuario de la app
+Se puede combinar con otras actividades para que tenga como un análisis completo de la salud del paciente.
+Genera actualizaciones por todas las pautas y puede llegar a ser algo incomodo para el usuario de la app.
 
 **Elementos futuros dentro de las pruebas:**
-Decarga de BD para consulta de medicamentos, puede ocupar espacio en el dispositivo
+Decarga de BD para consulta de medicamentos, puede ocupar espacio en el dispositivo.
 Debe revisarse los bloqueos con huella dactilar y pin.
-Bloqueo de toma de captura de pantallas-> Pruebas seguridad
+Bloqueo de toma de captura de pantallas-> Pruebas seguridad.
 Se esta presenta fallo en la parte superior en el botón de actualización del horario, se demora de 6 a 8 seg en cargar los horarios del día y posteriores.
 Para que me muestra el horario de toma de medicamentos del día de ayer??
 Pruebas en las versiones 4+ hasta la versión de Android actual y ver su comportamiento.
-muestra comportamiento anómalo la actualización de la base de Datos de medicamentos
+muestra comportamiento anómalo la actualización de la base de Datos de medicamentos.
