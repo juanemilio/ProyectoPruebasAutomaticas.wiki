@@ -22,9 +22,7 @@ al crear las pautas debe indicarse el periodo de repetición por ejemplo se debe
 
 ¿Cual es la finalidad?:
 
-
-
-
+Recordar al usuario de la aplicación a que hora debe tomar su medicamento, en que comida debe hacerlo y por cuantos días para que no se le olvide, sobre todo para medicinas que requieren esa clase de seguimiento
 
 Fortalezas:
 
@@ -39,5 +37,4 @@ Elementos futuros dentro de las pruebas:
 Decarga de BD para consulta de medicamentos, puede ocupar espacio en el dispositivo
 Debe revisarse los bloqueos con huella dactilar y pin.
 Bloqueo de toma de captura de pantallas-> Pruebas seguridad
-
 
