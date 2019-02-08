@@ -9,11 +9,12 @@ Probar registro de usuario
 Probar un login exitoso
 
 # Descripción
-Habitica es una app RPG que permite gestionar tareas…..
+Habitica es una app RPG que permite gestionar tarea a modo de juegos, con el fin de incentivar al usuario a completarlas y así ganar puntos. Es de código abierto y desarrollada en Node.js por 
+HabitRPG, Inc.
 
-Para el desarrollo de las pruebas se selecciona como herramienta CYPRESS que es……….. 
+Para la ejecución de las pruebas se selecciona como herramienta CYPRESS que es un framework que está diseñado especialmente para manejar frameworks de JavaScript modernos, React, Angular, etc. Pero, también funciona igual de bien en páginas o aplicaciones renderizadas en servidor.
 
-# Desarrollo de las pruebas.
+Desarrollo de las pruebas.
 Las pruebas son ejecutadas con Cypress desde un esntorno Linux – Ubuntu 18.04, se crean los scripts y se analizan los resultados de cada uno
 
 Scripts:
