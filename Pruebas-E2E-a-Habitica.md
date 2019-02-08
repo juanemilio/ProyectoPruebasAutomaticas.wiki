@@ -20,11 +20,11 @@ Scripts:
 
 **1. Login fallido**
 
-`describe('Login Fallido Habitica', function() {
+`
+describe('Login Fallido Habitica', function() {
     it('Login Fallido Habitica', function() {
       cy.visit('https://habitica.com/static/home')
       cy.contains('Entrar').click()   
-
       cy.get('#login-form').find('input[id=usernameInput]').click().type("juanemilio138@gmail.com")
       cy.get('#login-form').find('input[id=passwordInput]').click().type("1234")
       cy.contains('Entrar').click()          
@@ -34,11 +34,10 @@ Scripts:
 
 **2. Registro de nueva cuenta**
 
-`describe('Registro Habitica', function() {
+`
+describe('Registro Habitica', function() {
     it('Registro Habitica', function() {
       cy.visit('https://habitica.com/static/home')
-      
-
        cy.get('.form').find('input[id=usernameInput]').click().type("pruebaset2")
        cy.get('.form').find('input[type=email]').click().type("juanemilio138@gmail.com")
        cy.get('.form').find('input[placeholder=Contraseña]').click().type("pruebas1234")
@@ -57,7 +56,6 @@ describe('Login correcto Habitica', function() {
     it('Login correcto Habitica', function() {
       cy.visit('https://habitica.com/static/home')
       cy.contains('Entrar').click()   
-
       cy.get('#login-form').find('input[id=usernameInput]').click().type("pruebaset2")
       cy.get('#login-form').find('input[id=passwordInput]').click().type("pruebas1234")
       cy.contains('Entrar').click()          
