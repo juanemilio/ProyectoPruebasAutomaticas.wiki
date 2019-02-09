@@ -1,4 +1,4 @@
-# **OBJETIVO**
+## # **OBJETIVO**
 El objetivo de esta estrategia es cubrir el mayor porcentaje de escenarios posibles dentro de las pruebas para nuestra solución para TSDC el cual tendrá ajustes y mejoras a lo largo de los sprints pero como versión inicial contiene lo siguiente:
 
 ## Plan de Pruebas Solución
