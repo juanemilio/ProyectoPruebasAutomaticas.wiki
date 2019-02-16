@@ -1,6 +1,8 @@
 ## **Semana 1**
 
-* Definición de herramientas Caléndula y Omninotes para móviles, no se había definido aplicación web aun, se efectúan pruebas exploratorias de cada una. sin integrante #3
+* Definición de herramientas Caléndula y Omninotes para móviles
+* no se había definido aplicación web aun
+* se efectúan pruebas exploratorias de cada una. sin integrante #3
 
 ## **Semana 2**
 
