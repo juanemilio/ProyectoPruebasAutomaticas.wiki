@@ -4,6 +4,17 @@ El objetivo de esta estrategia es cubrir el mayor porcentaje de escenarios posib
 ## Plan de Pruebas Solución
 
 ### **HABITICA: WEB**
+
+**Características de la app: **
+Responsiva
+Nativa
+hibrida
+reactiva
+Multidispsitivo
+
+**Contexto de Uso**
+Cual es la finalidad de estas pruebas, que voy a abarcar...
+**Propuesta**
 1. Pruebas Exploratorias 
 2. Pruebas Progressive App que midan Rendimiento, visualizaciones, navegadores, cache y se van haciendo observaciones de resultados con Google LightHouse para ver su uso dentro de entorno mobile/web.
 3. Pruebas E2E que revisen lo siguiente:
@@ -17,15 +28,31 @@ El objetivo de esta estrategia es cubrir el mayor porcentaje de escenarios posib
 * Cumplimiento de Pendiente
 * Creación y eliminación de Recompensa
 * Cumplimiento de Recompensa
-
 Herramienta a usar E2E: CYPRESS
 Herramienta a usar Progressive App: Chrome Web Server (Desarrollador) - Google LightHouse
 
-4. Duración Pruebas Exploratorias: 2 h
-5. Duración Pruebas Progressive Apps: 10 h
-6. Duración E2E: 25 h
+**Presupuesto:** 
+
+
+**Tiempo disponible para las pruebas**
+* Duración Pruebas Exploratorias: 2 h
+* Duración Pruebas Progressive Apps: 10 h
+* Duración E2E: 25 h
+
+**Cobertura o densidad de defectos**
+
+
 
 ### **CALENDULA: MOBILE**
+**Características de la app: **
+Responsiva
+Nativa
+hibrida
+reactiva
+Multidispsitivo
+**Contexto de Uso**
+Cual es la finalidad de estas pruebas, que voy a abarcar...
+**Propuesta**
 1. Pruebas Exploratorias en el dispositivo.
 2. Pruebas Progressive App que midan Rendimiento, visualizaciones en dispositivos Android (S.O 9, 7, 6, 4), cache y se van haciendo observaciones de resultados con Google LightHouse para ver su uso dentro de entorno mobile/web.
 Herramienta a usar Progressive App: Chrome Web Server (Desarrollador) - Google LightHouse.
@@ -37,9 +64,17 @@ Herramienta a usar Progressive App: Chrome Web Server (Desarrollador) - Google L
 * Vincular pauta a rutina de paciente
 * Rechazo de la notificación por parte del paciente
 * Escoger vista de paciente
-5. Duración Pruebas Exploratorias: 1 h
-6. Duración Pruebas Progressive Apps: 16 h
-7. E2E y Headless: 50 h
+
+**Presupuesto:** 
+
+
+**Tiempo disponible para las pruebas**
+
+* Duración Pruebas Exploratorias: 1 h
+* Duración Pruebas Progressive Apps: 16 h
+* E2E y Headless: 50 h
+
+**Cobertura o densidad de defectos**
 
 
 
