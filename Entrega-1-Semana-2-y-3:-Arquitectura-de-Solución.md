@@ -9,5 +9,5 @@ Dentro de la tercera semana, dentro de la aplicación Habitica es la siguiente:
 
 
 Y para aplicación Caléndula es la siguiente:
-
+![](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/ArquitecturaCalendula.png)
 
