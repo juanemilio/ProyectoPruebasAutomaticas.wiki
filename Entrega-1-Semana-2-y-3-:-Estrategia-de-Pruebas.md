@@ -45,7 +45,7 @@ Herramienta a usar Progressive App: Chrome Web Server (Desarrollador) - Google L
 * Duración E2E: 25 h
 
 **Cobertura o densidad de defectos**
-
+La cobertura esperada es de 40% de pruebas automatizadas centrando el trabajo en sus principales requisitos funcionales.
 
 
 ### **CALENDULA: MOBILE**
