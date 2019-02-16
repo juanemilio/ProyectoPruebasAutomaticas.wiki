@@ -43,11 +43,10 @@ Herramienta a usar Progressive App: Chrome Web Server (Desarrollador) - Google L
 
 
 ### **CALENDULA: MOBILE**
-**Características de la app: **
-híbrida
 
-**Contexto de Uso:**
-Pruebas funcionales y no funcionales las cuales permitan automatizar de la aplicación. (API - Integración - Componentes)
+**Características de la app:** híbrida
+
+**Contexto de Uso:** Pruebas funcionales y no funcionales las cuales permitan automatizar de la aplicación. (API - Integración - Componentes).
 Automatización modular que no dependa de otros componentes, tener pruebas separadas que me permitan 'unirlas' para completar un escenario de pruebas (solo de la aplicación).
 
 **Propuesta:**
@@ -64,6 +63,7 @@ Herramienta a usar Progressive App: Chrome Web Server (Desarrollador) - Google L
 
 **Presupuesto:** 
 $50.000.000 inversión
+
 **Tiempo disponible para las pruebas**
 * 4 Meses
 
