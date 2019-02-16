@@ -4,18 +4,16 @@ El objetivo de esta estrategia es cubrir el mayor porcentaje de escenarios posib
 ### **HABITICA: WEB**
 
 **Características de la app: **
-Responsiva
-Nativa
-hibrida
-reactiva
-Multidispsitivo
+Web
 
 **Contexto de Uso**
-Cual es la finalidad de estas pruebas, que voy a abarcar...
+Probar las principales funcionalidades de la aplicación y medir su desempeño.
 
 **Propuesta**
 1. Pruebas Exploratorias 
+
 2. Pruebas Progressive App que midan Rendimiento, visualizaciones, navegadores, cache y se van haciendo observaciones de resultados con Google LightHouse para ver su uso dentro de entorno mobile/web.
+
 3. Pruebas E2E que revisen lo siguiente:
 * Creación de Usuario existente - nuevo - fallido
 * Creación de Avatar
