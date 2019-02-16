@@ -3,8 +3,7 @@ El objetivo de esta estrategia es cubrir el mayor porcentaje de escenarios posib
 
 ### **HABITICA: WEB**
 
-**Características de la app: **
-Web
+**Características de la app: ** Web
 
 **Contexto de Uso**
 Probar las principales funcionalidades de la aplicación y medir su desempeño.
