@@ -73,7 +73,7 @@ Herramienta a usar Progressive App: Chrome Web Server (Desarrollador) - Google L
 
 **Presupuesto:** $50.000.000 inversión
 
-**Tiempo disponible para las pruebas:** 4 Meses
+**Tiempo disponible para las pruebas:** Tiempo de construcción de las pruebas de dedicación de 4 horas a la semana.
 
 **Cobertura o densidad de defectos:** 
 la cobertura es poder llegar a tener un alcance del 65% automatizado que abarquen API Test, Component e Integration Tests
