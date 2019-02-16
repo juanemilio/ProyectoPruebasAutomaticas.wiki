@@ -11,7 +11,7 @@
 
 ## **Semana 3**
 
-* Se separan diseños por aplicación para las pruebas
+* Se separan diseños por aplicación para las pruebas (se dejan finalmente habitica y Calendula)
 * Profundización de estrategia de pruebas
 * Exploratorias de habitica
 * continuación test e2e habitica
