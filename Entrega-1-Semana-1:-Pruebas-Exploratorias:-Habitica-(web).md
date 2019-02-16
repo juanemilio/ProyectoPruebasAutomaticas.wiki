@@ -9,4 +9,4 @@ Aplicación que permite la gestión de tareas a modo de vídeo juego, permitiend
 
 **Fortalezas:** Ayuda a recordar las tareas pendientes, los hábitos a mejorar y llevar un orden en la agenda real del usuario, de cierto modo podría también ayudar a muchas personas a incentivarse a cumplir sus propósitos. 
 
-**Debilidades: ** Existe textos que no están traducidos a español, podría mejorarse el estilo y hacerlo más amigable, la web es reponsive pero en algunas pantallas no aprovecha muy bien los espacios lo que la hace un poco incomoda de consumir.
+**Debilidades:** Existe textos que no están traducidos a español, podría mejorarse el estilo y hacerlo más amigable, la web es reponsive pero en algunas pantallas no aprovecha muy bien los espacios lo que la hace un poco incomoda de consumir.
