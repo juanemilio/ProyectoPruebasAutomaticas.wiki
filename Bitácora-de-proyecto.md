@@ -15,4 +15,5 @@
 * Profundización de estrategia de pruebas
 * Exploratorias de habitica
 * continuación test e2e habitica
+* Diseño de Caléndula con dudas de uso de base de datos on premise aparte de las del dispositivo para pruebas de componentes
 
