@@ -12,9 +12,21 @@ Probar las principales funcionalidades de la aplicación y medir su desempeño.
 **Propuesta**
 1. Pruebas Exploratorias 
 
+Las pruebas exploratorias sobre esta app se basaran en el CRUD de sus principales categorías: hábitos, tareas, pendientes y recompensas, siendo estas las acciones con mayor posibilidad de ser ejecutadas un mayor número de veces por los usuarios. También se dedicará una parte de pruebas a elementos de configuración y personalización
+
 2. Pruebas Progressive App que midan Rendimiento, visualizaciones, navegadores, cache y se van haciendo observaciones de resultados con Google LightHouse para ver su uso dentro de entorno mobile/web.
 
-3. Pruebas E2E que revisen lo siguiente:
+3. Pruebas E2E
+
+Las pruebas E2E se enfocaron sobre el CRUD de principales categorías: hábitos, tareas, pendientes y recompensas, se pudo probar la creación combinada con la edición y eliminación en un solo test, y por separado. 
+
+3.1. Modo Normal
+Realizar pruebas utilizando el navegador completo y todos los recursos tanto del cliente como del servidor para verificar problemas cuando el consumo es alto.
+
+3.2. Modo HeadLesss
+Realizar pruebas headless para optimizar recursos y tiempos de ejecución, permitiendo el enfoque directamente en la prueba y aumentar el número de repeticiones y pruebas simultaneas.
+
+3.3. Listado inicial de pruebas E2E a realizar:
 * Creación de Usuario existente - nuevo - fallido
 * Creación de Avatar
 * Creación y eliminación de hábito
@@ -27,9 +39,6 @@ Probar las principales funcionalidades de la aplicación y medir su desempeño.
 * Cumplimiento de Recompensa
 Herramienta a usar E2E: CYPRESS
 Herramienta a usar Progressive App: Chrome Web Server (Desarrollador) - Google LightHouse
-
-**Presupuesto:** 
-
 
 **Tiempo disponible para las pruebas**
 * Duración Pruebas Exploratorias: 2 h
