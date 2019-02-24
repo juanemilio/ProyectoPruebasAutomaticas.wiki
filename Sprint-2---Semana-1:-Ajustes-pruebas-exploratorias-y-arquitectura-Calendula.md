@@ -18,7 +18,7 @@ Ajustes a la estrategia de las pruebas, complementando las pruebas exploratorias
 
 
 ## Modelo de Dominio
-
+![](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/Calendula%20ER.png)
 
 
 ## Modelo Contextual
