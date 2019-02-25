@@ -14,7 +14,7 @@ Ajustes a la estrategia de las pruebas, complementando las pruebas exploratorias
 * desinstalar la aplicación.
 
 ## Grafo de Exploración
-![](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/FlujoCalendula.pdf)
+![](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/Flujo%20Calendula.png)
 
 
 
