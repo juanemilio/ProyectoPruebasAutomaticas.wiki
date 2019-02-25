@@ -33,6 +33,7 @@ Ajustes a la estrategia de las pruebas, complementando las pruebas exploratorias
 
 
 # Arquitectura
+--Pendiente por definir aun
 Dentro de la estrategia de las pruebas tenemos lo siguiente:
 * Por definir la URL de donde se obtienen las .APK
 * Definir check de pruebas (oK o no OK)
