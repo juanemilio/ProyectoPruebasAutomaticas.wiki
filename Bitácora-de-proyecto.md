@@ -20,4 +20,4 @@
 ## **Semana 4**
 * Sigue definiéndose cual va a ser la arquitectura, se empieza tarde a efectuar estas definiciones
 * Fallos de la aplicación calendula en android studio y esta quitando mucho tiempo
-* Profundización en pruebas exploratorias
+* Profundización en pruebas exploratorias en Calendula. y su codigo
