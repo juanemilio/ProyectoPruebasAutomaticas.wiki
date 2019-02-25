@@ -33,4 +33,8 @@ Ajustes a la estrategia de las pruebas, complementando las pruebas exploratorias
 
 
 # Arquitectura
+Dentro de la estrategia de las pruebas tenemos lo siguiente:
+* Por definir la URL de donde se obtienen las .APK
+* Definir check de pruebas (oK o no OK)
+* se mantiene los tiempos 8 horas semanales de dedicación
 
