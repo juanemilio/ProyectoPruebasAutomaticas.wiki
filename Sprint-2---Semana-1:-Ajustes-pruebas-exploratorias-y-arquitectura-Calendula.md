@@ -14,6 +14,7 @@ Ajustes a la estrategia de las pruebas, complementando las pruebas exploratorias
 * desinstalar la aplicación.
 
 ## Grafo de Exploración
+Sin definir aun
 
 
 
