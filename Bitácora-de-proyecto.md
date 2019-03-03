@@ -28,5 +28,5 @@
 ## **Semana 6**
 * Se cambia el diagrama de arquitectura
 * Se crea la primera versión de apliación con capacidad de registro de app y estrategias (carga de script)
-* Se implementa la ejecución de pruebas E2E, Random, las E2E se ejecutan con Cypress para una aplicación web y las se ejecutan tanto en Cypress como en ADB.
+* Se implementa la ejecución de pruebas E2E, Random, las E2E se ejecutan con Cypress para una aplicación web y las Random se ejecutan tanto en Cypress como en ADB.
 * Se desarrolla la funcionalidad de cambio de estados de las pruebas y la visualización de los resultados arrojados por los frameworks tras finalizar las pruebas.
