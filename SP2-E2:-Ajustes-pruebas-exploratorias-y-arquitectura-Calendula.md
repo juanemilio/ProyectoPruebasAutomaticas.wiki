@@ -13,9 +13,9 @@ Dado lo que mencioné en la bitácora, no encontré forma de relacionar pruebas 
 ....
 Obviamente faltan por terminar los pasos hasta cerrar la app (e2e). ya entiendo los pasos y las variables obtenidas de .apk y se guardan y configuran en calabash-step.rb
 
+El video se puede descargar aca: [Video](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/2019-03-03-Calabash2.mov)
 
 ## Arquitectura
 Ver pagina arquitectura de la solución
-
 
 
