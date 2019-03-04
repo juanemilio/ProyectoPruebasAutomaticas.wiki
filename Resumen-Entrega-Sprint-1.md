@@ -11,7 +11,7 @@ Habitica y su resumen se encuentra en [Este Enlace](https://github.com/juanemili
 La estrategia de pruebas para las aplicaciones seleccionadas se ubica en: [Este Enlace](https://github.com/juanemilio/ProyectoPruebasAutomaticas/wiki/SP1-E3:-Estrategia-de-Pruebas)
 
 **Diseño herramienta**
-El diseño de cada herramienta se ubica en [Este Enlace](https://github.com/juanemilio/ProyectoPruebasAutomaticas/wiki/SP1-E3:-Arquitectura-de-Soluci%C3%B3n)
+El diseño de cada herramienta se ubica en [Este Enlace](https://github.com/juanemilio/ProyectoPruebasAutomaticas/wiki/SP1-E3:-Arquitectura-de-Solución)
 
 
 
