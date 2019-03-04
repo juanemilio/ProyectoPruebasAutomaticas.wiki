@@ -10,8 +10,9 @@ Para esta semana sin cambios
 
 ## Pruebas BDD
 Dado lo que mencioné en la bitácora, no encontré forma de relacionar pruebas e2e para móviles y con la mas cercana (webdriver.io y protactor), se tienen ciertas configuraciones que se deben colocar en los wdio.config que aun no me queda claro, por ende se opta por arrancar e2e mediante escenarios como lo muestro a continuación:
-![](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/BDD1-Calabash-Calendula.png)
+....
 Obviamente faltan por terminar los pasos hasta cerrar la app (e2e). ya entiendo los pasos y las variables obtenidas de .apk y se guardan y configuran en calabash-step.rb
+
 
 ## Arquitectura
 Ver pagina arquitectura de la solución
