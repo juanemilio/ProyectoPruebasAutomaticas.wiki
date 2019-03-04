@@ -32,5 +32,5 @@
 * Se desarrolla la funcionalidad de cambio de estados de las pruebas y la visualización de los resultados arrojados por los frameworks tras finalizar las pruebas.
 
 ## **Semana 7**
-* Tras varios intentos fallidos de puesta en marcha e2e testing para Caléndula con Cypress, webdriver y protector. Se opta por empezar a usar BDD desde las pruebas de mobile desde el despliegue del .apk.
+* Tras varios intentos fallidos de puesta en marcha e2e testing para Caléndula con Cypress, webdriver y protector. Se opta por empezar a usar BDD desde las pruebas de mobile desde el despliegue del .apk. dado que el proyecto en Android studio no corre para poder crear los test dentro del proyecto. Esta es principal inquietud para la sesión web.
 * Monkey test no se tiene certeza si es posible usarlas desde Otra aplicación aparte de las usada en el taller (UI/Application Exerciser Monkey).
