@@ -18,6 +18,7 @@ Aplicación móvil encargada de recordar al paciente y/o pacientes la toma de su
 
 ## Funcionalidades herramienta
 
+[Caléndula Sprint 2](https://github.com/juanemilio/ProyectoPruebasAutomaticas/wiki/SP2-E1:-Ajustes-pruebas-exploratorias-y-arquitectura-Calendula)
 
 ## Demo
 
