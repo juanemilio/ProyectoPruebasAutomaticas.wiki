@@ -3,7 +3,7 @@ El objetivo de esta estrategia es cubrir el mayor porcentaje de escenarios posib
 
 ## **DASHBOARD**
 
-
+Colocar info de la das board acá
 
 
 ### **HABITICA: WEB**
