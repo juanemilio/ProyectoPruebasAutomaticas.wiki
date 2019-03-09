@@ -1,6 +1,11 @@
 ## **OBJETIVO**
 El objetivo de esta estrategia es cubrir el mayor porcentaje de escenarios posibles dentro de las pruebas para nuestra solución para TSDC.
 
+## **DASHBOARD**
+
+
+
+
 ### **HABITICA: WEB**
 
 **Características de la app:** Web
@@ -50,33 +55,27 @@ La cobertura esperada es de 40% de pruebas automatizadas centrando el trabajo en
 
 ### **CALENDULA: MOBILE**
 
-**Características de la app:** híbrida
+**Características de la app:** Movil
 
-**Contexto de Uso:** Pruebas funcionales y no funcionales las cuales permitan automatizar de la aplicación. (API - Integración - Componentes).
-Automatización modular que no dependa de otros componentes, tener pruebas separadas que me permitan 'unirlas' para completar un escenario de pruebas (solo de la aplicación).
+**Contexto de Uso:** Pruebas Funcionales que permitan el conocimiento del funcionamiento de la herramienta y de su código fuente.
+Entender la interacción de la herramienta en cuanto a la relación entre pacientes, medicamentos y periodos de tiempo en el cual se deben tomar éstos.
 
 **Propuesta:**
-1. Pruebas Progressive App que midan Rendimiento, visualizaciones en dispositivos Android (S.O 9, 7, 6, 4), cache y se van haciendo observaciones de resultados con Google LightHouse para ver su uso dentro de entorno mobile/web.
-
-2. Herramienta a usar Progressive App: Chrome Web Server (Desarrollador) - Google LightHouse.
-
-3. Detención de posibles fallos en la configuración y desempeño de las pruebas mediante Protactor.js, esta misma herramienta se usará para pruebas con intervención del frontEnd también.
+1. Interacción de .apk de Caléndula usando
+* BDT: Calabash
 
 4. Casos Funcionales a Probar
 
-* Creación de botiquín a un paciente
-* Creación de una pauta a un paciente
-* Creación de notificaciones del paciente
-* Vincular pauta a rutina de paciente
-* Rechazo de la notificación por parte del paciente
-* Escoger vista de paciente.
+* Pagina de Bienvenida
+* Creación de Paciente no por defecto
+* Creación de medicamento
 
-**Presupuesto:** $50.000.000 inversión
+
+**Presupuesto:** $10.000.000 inversión
 
 **Tiempo disponible para las pruebas:** Tiempo de construcción de las pruebas de dedicación de 4 horas a la semana.
 
 **Cobertura o densidad de defectos:** 
-la cobertura es poder llegar a tener un alcance del 65% automatizado que abarquen API Test, Component e Integration Tests
-
-
-
+* Valores limite de versión de S.O: mínimo 4.0 máximo 7.0
+* Dispositivos samsung y nexus
+* Codificación en ingles únicamente para BDT
