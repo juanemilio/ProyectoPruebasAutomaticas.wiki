@@ -1,8 +1,6 @@
 ## Estrategia de pruebas
 [Estrategia](https://github.com/juanemilio/ProyectoPruebasAutomaticas/wiki/SP1-E3:-Estrategia-de-Pruebas)
 
-
-
 ## Descripción apps
 
 ### Caléndula: 
@@ -22,4 +20,12 @@ Completar acá
 
 ## Demo
 
+
 ## Defectos encontrados
+
+### Caléndula
+Se corren 5 veces secuenciales la aplicación (Escenarios de Menú de Bienvenida y Creación de Usuario). en total son 14 pasos de los cuales 2 fallan por timeout, se amplia el tiempo y los pasos funcionan.
+
+### Habitica
+
+Completar acá
