@@ -18,6 +18,8 @@ Completar acá
 
 [Caléndula Sprint 2](https://github.com/juanemilio/ProyectoPruebasAutomaticas/wiki/SP2-E1:-Ajustes-pruebas-exploratorias-y-arquitectura-Calendula)
 
+Coloca acá lo de la random
+
 ## Demo
 
 
