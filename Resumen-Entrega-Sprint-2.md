@@ -30,4 +30,5 @@ Se corren 5 veces secuenciales la aplicación (Escenarios de Menú de Bienvenida
 
 ### Habitica
 
-Completar acá
+En esta app se detectaron varias pruebas Flaky, debido a que la aplicación cambia de manera aleatoria los nombres de los botones por sinónimos, con lo cual fue necesario ajustar los scripts para que mapearan por clases o ids de botones y otros componentes.
+Otro caso detectado es que la carga de la pantalla inicial no siempre es rápida, alguna veces tarda mucho y otras el server no responde.
