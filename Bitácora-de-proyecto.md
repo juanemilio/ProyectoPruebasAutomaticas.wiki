@@ -40,6 +40,5 @@
 * se encuentra una forma de colocar los pantallazos de las pruebas al tomar las pantallas desde el escenario pero la variable screenshot-path no funciona correctamente.
 * sigue sin funcionar proyecto en Android studio de Caléndula, posible tema de permiso a mis carpetas de mi equipo.
 * completado escenario de creación de paciente con fallos
-
 * En las pruebas exploratorias de Habitica se crea un diagrama de pantallas con la ilustración de los cuadros de diálogo que intervienen en los CRUD de los casos de uso testeados hasta el momento.
 * Se sube el script de las pruebas E2E de Habitica y su respectivo resultado.
