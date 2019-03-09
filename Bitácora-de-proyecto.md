@@ -39,4 +39,4 @@
 * Por defecto, las pruebas siempre parten desde la apertura por primera vez de la aplicación movil
 * se encuentra una forma de colocar los pantallazos de las pruebas al tomar las pantallas desde el escenario pero la variable screenshot-path no funciona correctamente.
 * sigue sin funcionar proyecto en Android studio de Caléndula, posible tema de permiso a mis carpetas de mi equipo.
-*completado escenario de creación de paciente con fallos
+* completado escenario de creación de paciente con fallos
