@@ -33,6 +33,7 @@ Calendula: adb shell monkey -p es.usc.citius.servando.calendula -v 1000
 
 ## Demo
 
+[Caléndula BDT](https://github.com/juanemilio/ProyectoPruebasAutomaticas/tree/master/Calabash)
 
 ## Defectos encontrados
 
