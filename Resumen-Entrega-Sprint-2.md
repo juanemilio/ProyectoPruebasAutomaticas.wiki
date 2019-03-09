@@ -10,7 +10,7 @@ Aplicación móvil encargada de recordar al paciente y/o pacientes la toma de su
 
 ### Habitica
 
-
+Completar acá
 
 ## Diseño herramienta
 
