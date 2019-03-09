@@ -4,9 +4,17 @@ Realizas diferentes pruebas E2E a la apliación RPG Habitica.
 
 # Plan de pruebas
 
-Probar un login fallido
-Probar registro de usuario
-Probar un login exitoso
+Login fallido
+
+Login correcto
+
+CRUD de hábitos
+
+CRUD de diarias
+
+CRUD de recompensas
+
+CRUD de pendientes
 
 # Descripción
 Habitica es una app RPG que permite gestionar tarea a modo de juegos, con el fin de incentivar al usuario a completarlas y así ganar puntos. Es de código abierto y desarrollada en Node.js por 
