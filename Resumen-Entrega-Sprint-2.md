@@ -28,8 +28,7 @@ Calendula: adb shell monkey -p es.usc.citius.servando.calendula -v 1000
 **Resultado de pruebas Random**
 [Calendula](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/Ramdon_Resultados_Calendula.txt)
 
-[Habitica]
-(https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/Ramdon_Resultados_Habitica.txt)
+[Habitica](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/Ramdon_Resultados_Habitica.txt)
 
 ## Demo
 
