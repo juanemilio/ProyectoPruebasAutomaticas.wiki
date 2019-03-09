@@ -8,7 +8,7 @@ Aplicación móvil encargada de recordar al paciente y/o pacientes la toma de su
 
 ### Habitica
 
-Completar acá
+Aplicación que permite la gestión de tareas a modo de vídeo juego, permitiendo al usuario alcanzar logros al mismo tiempo que cumple sus objetivos o metas propuestas en su vida cotidiana, está construida en JavaScript, usa base de dato MongoDB y se puede ejecutar de manera local en sistema en Linux, Windows o MacOS.
 
 ## Diseño herramienta
 
