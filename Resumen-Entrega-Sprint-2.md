@@ -18,14 +18,14 @@ Aplicación que permite la gestión de tareas a modo de vídeo juego, permitiend
 
 [Caléndula Sprint 2](https://github.com/juanemilio/ProyectoPruebasAutomaticas/wiki/SP2-E1:-Ajustes-pruebas-exploratorias-y-arquitectura-Calendula)
 
-**Pruebas Ramdon**
+**Pruebas Random**
 
 Calendula: adb shell monkey -p es.usc.citius.servando.calendula -v 1000
 
 [Habitica](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/Ramdon_Habitica.js)
 
 
-**Resultado de pruebas Ramdon**
+**Resultado de pruebas Random**
 [Calendula](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/Ramdon_Resultados_Calendula.txt)
 
 [Habitica](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/Ramdon_Resultados_Habitica.txt)
