@@ -19,9 +19,9 @@ Las pruebas son ejecutadas con Cypress desde un esntorno Linux – Ubuntu 18.04,
 
 **Scripts:**
 
+[Scripts E2E](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/E2E_Habitica.txt)
 
-**Resultados**
+**Resultados:**
 
-
-
+[Resultados](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/E2E_Resultados_Habitica.txt)
 
