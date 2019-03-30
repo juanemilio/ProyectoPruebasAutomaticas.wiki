@@ -17,7 +17,7 @@ Desarrollo de las pruebas.
 Las pruebas son ejecutadas utilizando Cucumber en un entorno Windows 8.1. se crean los scripts y se realizan las pruebas.
 
 **Feature:**
-[Scripts E2E](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/BDT_Habitica_feature.txt)
+[Feature BDT](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/BDT_Habitica_feature.txt)
 
 **Steps:**
-[Scripts E2E](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/BDT_Habitica_step.js)
+[Steps BDT](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/BDT_Habitica_step.js)
