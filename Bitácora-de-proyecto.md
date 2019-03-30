@@ -43,3 +43,7 @@
 * En las pruebas exploratorias de Habitica se crea un diagrama de pantallas con la ilustración de los cuadros de diálogo que intervienen en los CRUD de los casos de uso testeados hasta el momento.
 * Se sube el script de las pruebas E2E de Habitica y su respectivo resultado.
 * Se realizan pruebas Random a Calendula y a Habitica.
+
+## **Semana 10**
+* Se actualiza el diagrama de arquitectura incluyendo un repositorio para almacenar screnshots.
+* Se agregan algunos test para Habitica usando DBT.
