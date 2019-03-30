@@ -16,11 +16,8 @@ CRUD de hábitos
 Desarrollo de las pruebas.
 Las pruebas son ejecutadas utilizando Cucumber en un entorno Windows 8.1. se crean los scripts y se realizan las pruebas.
 
-**Scripts:**
+**Feature:**
+[Scripts E2E](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/BDT_Habitica_feature.txt)
 
-[Scripts E2E](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/E2E_Habitica.txt)
-
-**Resultados:**
-
-[Resultados](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/E2E_Resultados_Habitica.txt)
-
+**Steps:**
+[Scripts E2E](https://github.com/juanemilio/ProyectoPruebasAutomaticas/blob/master/BDT_Habitica_step.js)
