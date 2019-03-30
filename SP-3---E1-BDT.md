@@ -1,6 +1,6 @@
 # Objetivos
 
-Realizas diferentes pruebas DBT a la apliación RPG Habitica.
+Realizas diferentes pruebas BDT a la apliación RPG Habitica.
 
 # Plan de pruebas
 
